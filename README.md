@@ -7,7 +7,7 @@
 ### Deterministic task graph execution framework for real-time systems.
 
 [![Release](https://img.shields.io/github/v/release/kostyk348/dso-runtime?sort=semver&color=blue)](https://github.com/kostyk348/dso-runtime/releases)
-[![License](https://img.shields.io/badge/license-Apache-2.0-green)](https://github.com/kostyk348/dso-runtime/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-green)](https://github.com/kostyk348/dso-runtime/blob/main/LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/kostyk348/dso-runtime?branch=main)](https://github.com/kostyk348/dso-runtime/commits/main)
 
 </div>
